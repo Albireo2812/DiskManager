@@ -1,0 +1,13 @@
+<h2 mat-dialog-title>Supprimer l'artiste</h2>
+
+<mat-dialog-content>
+  <p>
+    Êtes-vous sûr de vouloir supprimer <strong>{{ artist.fullName }}</strong> ?
+  </p>
+  <p>Cette action est irréversible.</p>
+</mat-dialog-content>
+
+<mat-dialog-actions>
+  <button mat-button (click)="cancel()">Annuler</button>
+  <button mat-button color="warn" (click)="confirm()">Supprimer</button>
+</mat-dialog-actions>

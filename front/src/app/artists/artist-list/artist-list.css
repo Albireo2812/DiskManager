@@ -1,0 +1,16 @@
+.table-container {
+  max-width: 800px;
+  margin: 40px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--mat-sys-level3);
+}
+
+.mat-mdc-header-row {
+  background-color: var(--mat-sys-surface-container-high);
+}
+
+.mat-mdc-row:hover .mat-mdc-cell {
+  background-color: var(--mat-sys-surface-container-highest);
+  cursor: pointer;
+}

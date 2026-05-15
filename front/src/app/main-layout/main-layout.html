@@ -1,0 +1,21 @@
+<mat-toolbar>
+  <div>
+    <span class="text-red-700">Disk Manager</span>
+
+    <button matButton [matMenuTriggerFor]="menuArtistes">Artistes</button>
+    <mat-menu #menuArtistes="matMenu">
+      <button mat-menu-item [routerLink]="'/artists'">Ajouter</button>
+      <button mat-menu-item [routerLink]="'/artist-list'">Consulter</button>
+    </mat-menu>
+
+    <button matButton [matMenuTriggerFor]="menuAlbums">Albums</button>
+    <mat-menu #menuAlbums="matMenu">
+      <button mat-menu-item>Ajouter</button>
+      <button mat-menu-item>Consulter</button>
+    </mat-menu>
+  </div>
+  <div>
+    <button matButton>Profil</button>
+  </div>
+</mat-toolbar>
+<router-outlet></router-outlet>

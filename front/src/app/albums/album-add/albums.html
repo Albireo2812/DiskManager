@@ -1,0 +1,22 @@
+<form class="flex flex-col items-center" [formGroup]="albumForm" (ngSubmit)="onSubmit()">
+  <mat-form-field appearance="outline" class="w-3xl">
+    <mat-label>Titre de l'album</mat-label>
+    <input matInput formControlName="albumTitleControl" ] />
+  </mat-form-field>
+  <mat-form-field appearance="outline" class="w-3xl">
+    <mat-label>Année de parution</mat-label>
+    <input matInput rows="10" formControlName="albumYearControl" ] />
+  </mat-form-field>
+  <mat-form-field appearance="outline" class="w-3xl">
+    <mat-label>Pochette</mat-label>
+    <input matInput formControlName="albumCoverArtControl" ] />
+  </mat-form-field>
+  <mat-form-field appearance="outline" class="w-3xl">
+    <mat-label>Artiste</mat-label>
+    <input matInput formControlName="albumArtistControl" ] />
+  </mat-form-field>
+  <div class="flex justify-end w-3xl gap-4">
+    <button matButton="filled" type="submit" [disabled]="!albumForm.valid">Valider</button>
+    <button matButton="text" (click)="onCancel()">Annuler</button>
+  </div>
+</form>

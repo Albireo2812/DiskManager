@@ -1,0 +1,18 @@
+<form class="flex flex-col items-center" [formGroup]="artistForm" (ngSubmit)="onSubmit()">
+  <mat-form-field appearance="outline" class="w-3xl">
+    <mat-label>Nom de l'artiste</mat-label>
+    <input matInput formControlName="artistNameControl" ] />
+  </mat-form-field>
+  <mat-form-field appearance="outline" class="w-3xl">
+    <mat-label>Biographie</mat-label>
+    <textarea matInput rows="10" formControlName="artistBiographyControl" ]></textarea>
+  </mat-form-field>
+  <mat-form-field appearance="outline" class="w-3xl">
+    <mat-label>Nationalité</mat-label>
+    <input matInput formControlName="artistNationalityControl" ] />
+  </mat-form-field>
+  <div class="flex justify-end w-3xl gap-4">
+    <button matButton="filled" type="submit" [disabled]="!artistForm.valid">Valider</button>
+    <button matButton="text" (click)="onCancel()">Annuler</button>
+  </div>
+</form>

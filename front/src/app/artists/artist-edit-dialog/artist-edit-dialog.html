@@ -1,0 +1,6 @@
+<h2 mat-dialog-title>Modifier l'artiste</h2>
+
+<mat-dialog-content>
+  <app-artist-form [artist]="artist" (submitted)="onSubmitted($event)" (cancelled)="onCancelled()">
+  </app-artist-form>
+</mat-dialog-content>

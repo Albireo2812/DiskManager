@@ -1,0 +1,13 @@
+<h2 mat-dialog-title>{{ artist().fullName }}</h2>
+
+<mat-dialog-content>
+  <p><strong>Nationalité :</strong> {{ artist().nationality }}</p>
+  <p><strong>Biographie :</strong> {{ artist().biography }}</p>
+</mat-dialog-content>
+
+<mat-dialog-actions>
+  <span class="spacer"></span>
+  <button mat-button mat-dialog-close>Fermer</button>
+  <button mat-button (click)="openDelete()">Supprimer</button>
+  <button mat-button (click)="openEdit()">Modifier</button>
+</mat-dialog-actions>

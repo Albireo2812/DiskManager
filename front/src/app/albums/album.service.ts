@@ -7,7 +7,7 @@ export class AlbumService {
   private apiUrl = 'http://localhost:3333/api/albums';
   private readonly http = inject(HttpClient);
 
-  addAlbum(album: { title: string; year: number; coverArt: string; artistId: number }) {
+  addAlbum(album: { title: string; year: number; coverArt: string | null; artistId: number }) {
     return this.http.post(this.apiUrl, album);
   }
 
@@ -17,7 +17,7 @@ export class AlbumService {
 
   updateAlbum(
     id: number,
-    album: { title: string; year: number; coverArt: string; artistId: number },
+    album: { title: string; year: number; coverArt: string | null; artistId: number },
   ) {
     return this.http.put(`${this.apiUrl}/${id}`, album);
   }

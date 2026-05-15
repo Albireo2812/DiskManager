@@ -18,7 +18,7 @@ export class ArtistEditDialog {
 
   onSubmitted(data: { fullName: string; biography: string; nationality: string }) {
     this.artistService.updateArtist(this.artist.id, data).subscribe({
-      next: (response) => this.dialogRef.close(response.artist),
+      next: (response) => this.dialogRef.close(response),
       error: (err) => console.error('Erreur lors de la modification :', err),
     });
   }

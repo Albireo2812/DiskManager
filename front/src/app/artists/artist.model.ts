@@ -6,3 +6,9 @@ export interface Artist {
   createdAt: string;
   updatedAt: string;
 }
+
+export interface ArtistCreate {
+  fullName: string;
+  biography: string;
+  nationality: string;
+}

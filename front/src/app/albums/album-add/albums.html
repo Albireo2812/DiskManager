@@ -13,7 +13,17 @@
   </mat-form-field>
   <mat-form-field appearance="outline" class="w-3xl">
     <mat-label>Artiste</mat-label>
-    <input matInput formControlName="albumArtistControl" ] />
+    <mat-select>
+      <mat-select-filter
+        [array]="artists()"
+        (filteredReturn)="filteredArtists.set($event)"
+        displayMember="fullName"
+        [color]="'primary'"
+      ></mat-select-filter>
+      @for (artist of filteredArtists(); track artist.id) {
+        <mat-option [value]="artist.id">{{ artist.fullName }}</mat-option>
+      }
+    </mat-select>
   </mat-form-field>
   <div class="flex justify-end w-3xl gap-4">
     <button matButton="filled" type="submit" [disabled]="!albumForm.valid">Valider</button>

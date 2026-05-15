@@ -10,8 +10,8 @@
 
     <button matButton [matMenuTriggerFor]="menuAlbums">Albums</button>
     <mat-menu #menuAlbums="matMenu">
-      <button mat-menu-item>Ajouter</button>
-      <button mat-menu-item>Consulter</button>
+      <button mat-menu-item [routerLink]="'/albums'">Ajouter</button>
+      <button mat-menu-item [routerLink]="'/album-list'">Consulter</button>
     </mat-menu>
   </div>
   <div>
